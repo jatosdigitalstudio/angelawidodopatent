@@ -218,7 +218,7 @@ export const enDictionary: SiteDictionary = {
         "Our team will reply to your email within 24 hours. For urgent filing deadlines, message us directly on WhatsApp.",
       sendAnother: "New Inquiry",
       errorGeneric:
-        "Submission failed. Please email info@angelawidodopatent.com or message us on WhatsApp.",
+        "Submission failed. Please email info@angelawidodo.com or message us on WhatsApp.",
     },
   },
   pages: {

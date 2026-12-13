@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   domain: (
     process.env.NEXT_PUBLIC_SITE_URL || "https://www.angelawidodo.com"
   ).replace(/\/$/, ""),
-  email: "info@angelawidodopatent.com",
+  email: "info@angelawidodo.com",
   phoneDisplay: "+62 812 1032 0656",
   phoneE164: "+6281210320656",
   whatsappNumber: "6281210320656",

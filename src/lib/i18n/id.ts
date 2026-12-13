@@ -218,7 +218,7 @@ export const idDictionary: SiteDictionary = {
         "Tim kami akan membalas email Anda dalam 24 jam. Untuk kebutuhan mendesak, silakan langsung hubungi WhatsApp kami.",
       sendAnother: "Kirim Lagi",
       errorGeneric:
-        "Gagal mengirim. Silakan email ke info@angelawidodopatent.com atau hubungi WhatsApp kami.",
+        "Gagal mengirim. Silakan email ke info@angelawidodo.com atau hubungi WhatsApp kami.",
     },
   },
   pages: {
