@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-serif), "EB Garamond", Georgia, serif;
+
+  --color-brand-navy: #0d1f45;
+  --color-brand-navy-deep: #08142e;
+  --color-brand-royal: #2859a5;
+  --color-brand-royal-bright: #365cad;
+  --color-brand-green: #2cb34a;
+  --color-brand-green-dark: #1b7d33;
+  --color-brand-gold: #f2ea49;
+  --color-brand-gold-accent: #c89b2b;
+  --color-surface-paper: #f8fafc;
+  --color-surface-ivory: #f3f6fb;
+  --color-ink-charcoal: #161d2b;
+  --color-ink-slate: #475569;
+  --color-border-subtle: #dbe3ef;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  background-color: #f8fafc;
+  color: #161d2b;
+  scroll-behavior: auto;
+}
+
+body {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  background-color: #f8fafc;
+  color: #161d2b;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+:focus-visible {
+  outline: 3px solid #2859a5;
+  outline-offset: 2px;
+}
+
+.bg-legal-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

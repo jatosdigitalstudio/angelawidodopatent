@@ -1,0 +1,65 @@
+import { cn } from "@/lib/utils";
+import { BrandEmblem } from "./BrandEmblem";
+
+interface BrandLockupProps {
+  variant?: "dark" | "light";
+  compact?: boolean;
+  showRule?: boolean;
+  className?: string;
+}
+
+export function BrandLockup({
+  variant = "dark",
+  compact = false,
+  showRule = false,
+  className,
+}: BrandLockupProps) {
+  const isLight = variant === "light";
+
+  return (
+    <div className={cn("inline-flex items-center gap-3 select-none", className)}>
+      <BrandEmblem
+        size={compact ? 40 : 48}
+        className="drop-shadow-xs transition-transform duration-300 group-hover:scale-[1.03]"
+        decorative
+      />
+      <div className="flex flex-col leading-none">
+        <div
+          className={cn(
+            "flex items-baseline gap-1 font-extrabold tracking-[0.04em]",
+            compact ? "text-[17px] sm:text-[19px]" : "text-[20px] sm:text-[22px]"
+          )}
+        >
+          <span className={isLight ? "text-white" : "text-[#2E57A6]"}>ANGELA</span>
+          <span
+            className={cn(
+              "font-black",
+              isLight ? "text-[#F2EA49]" : "text-[#C89B2B]"
+            )}
+            aria-hidden="true"
+          >
+            &amp;
+          </span>
+          <span className={isLight ? "text-white" : "text-[#2E57A6]"}>WIDODO</span>
+        </div>
+        <span
+          className={cn(
+            "mt-1 font-bold uppercase",
+            compact
+              ? "text-[8.5px] sm:text-[9.5px] tracking-[0.19em]"
+              : "text-[9.5px] sm:text-[10.5px] tracking-[0.21em]",
+            isLight ? "text-slate-300" : "text-[#1E232B]"
+          )}
+        >
+          Intellectual Property Consultant
+        </span>
+        {showRule && (
+          <span
+            className="mt-1.5 block h-[2.5px] w-full rounded-full bg-[#2CB34A]"
+            aria-hidden="true"
+          />
+        )}
+      </div>
+    </div>
+  );
+}

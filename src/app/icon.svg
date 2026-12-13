@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Angela &amp; Widodo Patent Emblem">
+  <title>Angela &amp; Widodo Patent Emblem</title>
+  <!-- Outer Lime Green Ring -->
+  <circle cx="60" cy="60" r="56" fill="#2CB34A" />
+  <!-- Royal Blue Core Circle -->
+  <circle cx="60" cy="60" r="49" fill="#2859A5" />
+  <!-- Geometric A & W Gold Monogram -->
+  <g fill="none" stroke="#F2EA49" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Upper A Chevron -->
+    <polyline points="37,59 60,18 83,59" />
+    <!-- Inner A Diamond Crossbar -->
+    <polyline points="48.5,38.5 60,58.5 71.5,38.5" />
+    <!-- Lower W Vertical Stems -->
+    <line x1="43" y1="59" x2="43" y2="97" />
+    <line x1="77" y1="59" x2="77" y2="97" />
+    <!-- Lower W Interlocking Cross -->
+    <line x1="43" y1="69" x2="77" y2="97" />
+    <line x1="77" y1="69" x2="43" y2="97" />
+  </g>
+</svg>
