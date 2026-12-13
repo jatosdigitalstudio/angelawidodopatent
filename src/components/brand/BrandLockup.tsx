@@ -17,13 +17,13 @@ export function BrandLockup({
   const isLight = variant === "light";
 
   return (
-    <div className={cn("inline-flex items-center gap-3 select-none", className)}>
+    <div className={cn("inline-flex items-center gap-2.5 select-none", className)}>
       <BrandEmblem
-        size={compact ? 40 : 48}
+        size={compact ? 38 : 46}
         className="drop-shadow-xs transition-transform duration-300 group-hover:scale-[1.03]"
         decorative
       />
-      <div className="flex flex-col leading-none">
+      <div className="inline-flex flex-col leading-none">
         <div
           className={cn(
             "flex items-baseline gap-1 font-extrabold tracking-[0.04em]",
@@ -44,10 +44,10 @@ export function BrandLockup({
         </div>
         <span
           className={cn(
-            "mt-1 font-bold uppercase",
+            "mt-1 font-bold uppercase whitespace-nowrap",
             compact
-              ? "text-[8.5px] sm:text-[9.5px] tracking-[0.19em]"
-              : "text-[9.5px] sm:text-[10.5px] tracking-[0.21em]",
+              ? "text-[6.8px] sm:text-[7.5px] tracking-[0.115em]"
+              : "text-[8px] sm:text-[8.6px] tracking-[0.135em]",
             isLight ? "text-slate-300" : "text-[#1E232B]"
           )}
         >

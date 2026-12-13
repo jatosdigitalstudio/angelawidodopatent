@@ -23,6 +23,9 @@ export function buildPageMetadata({
   const enUrl = `${SITE_CONFIG.domain}${localizedPath("en", path)}`;
   const idUrl = `${SITE_CONFIG.domain}${localizedPath("id", path)}`;
   const canonicalUrl = locale === "id" ? idUrl : enUrl;
+  const fullTitle = absoluteTitle ? title : `${title} | ${SITE_CONFIG.brandName}`;
+  const ogImageUrl = `${SITE_CONFIG.domain}/brand/opengraph-image.jpg`;
+  const emblemImageUrl = `${SITE_CONFIG.domain}/brand/awp-emblem.png`;
 
   const baseKeywords =
     locale === "en"
@@ -73,22 +76,32 @@ export function buildPageMetadata({
       alternateLocale: locale === "id" ? ["en_US"] : ["id_ID"],
       url: canonicalUrl,
       siteName: SITE_CONFIG.brandName,
-      title: absoluteTitle ? title : `${title} | ${SITE_CONFIG.brandName}`,
+      title: fullTitle,
       description,
       images: [
         {
-          url: `${SITE_CONFIG.domain}/brand/opengraph-image.png`,
+          url: ogImageUrl,
+          secureUrl: ogImageUrl,
+          type: "image/jpeg",
           width: 1200,
           height: 630,
           alt: `${SITE_CONFIG.brandLockup} — ${SITE_CONFIG.brandSubtitle}`,
+        },
+        {
+          url: emblemImageUrl,
+          secureUrl: emblemImageUrl,
+          type: "image/png",
+          width: 513,
+          height: 513,
+          alt: `${SITE_CONFIG.brandName} Emblem`,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: absoluteTitle ? title : `${title} | ${SITE_CONFIG.brandName}`,
+      title: fullTitle,
       description,
-      images: [`${SITE_CONFIG.domain}/brand/opengraph-image.png`],
+      images: [ogImageUrl],
     },
     robots: {
       index: true,

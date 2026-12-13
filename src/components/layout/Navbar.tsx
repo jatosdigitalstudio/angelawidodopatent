@@ -4,16 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import {
-  ArrowRight,
-  Clock,
-  Globe,
-  Mail,
-  Menu,
-  MessageCircle,
-  Phone,
-  X,
-} from "lucide-react";
+import { ArrowRight, Globe, Mail, Menu, MessageCircle, Phone, X } from "lucide-react";
 import { BrandLockup } from "@/components/brand/BrandLockup";
 import { SITE_CONFIG, getWhatsAppUrl } from "@/lib/site";
 import type { SiteDictionary } from "@/lib/i18n/types";
@@ -31,12 +22,14 @@ export function Navbar({ dict }: NavbarProps) {
   const locale = dict.locale;
   const targetLocale = locale === "en" ? "id" : "en";
   const switchedHref = switchLocalePath(pathname, targetLocale);
+  const enHref = switchLocalePath(pathname, "en");
+  const idHref = switchLocalePath(pathname, "id");
   const homeHref = localizedPath(locale, "/");
   const contactHref = localizedPath(locale, "/contact");
   const whatsappUrl = getWhatsAppUrl(dict.ctaBanner.whatsappPrefill);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 18);
+    const onScroll = () => setScrolled(window.scrollY > 14);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -61,56 +54,66 @@ export function Navbar({ dict }: NavbarProps) {
         {dict.nav.skipToContent}
       </a>
 
-      {/* Top Executive Utility Bar */}
-      <div className="hidden border-b border-white/10 bg-[#0D1F45] text-xs text-slate-200 lg:block">
+      {/* Clean, Minimal Top Utility Bar (Contact & Language Only) */}
+      <div className="hidden border-b border-white/10 bg-[#0D1F45] text-xs text-slate-300 lg:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
           <div className="flex items-center gap-6">
-            <span className="inline-flex items-center gap-1.5">
-              <Clock className="h-3.5 w-3.5 text-[#2CB34A]" aria-hidden="true" />
-              <span className="font-medium">{dict.hero.responseBadge}</span>
-            </span>
             <a
               href={`tel:${SITE_CONFIG.phoneE164}`}
-              className="inline-flex items-center gap-1.5 transition-colors hover:text-[#F2EA49]"
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-white"
             >
-              <Phone className="h-3.5 w-3.5 text-[#F2EA49]" aria-hidden="true" />
+              <Phone className="h-3.5 w-3.5 text-[#2CB34A]" aria-hidden="true" />
               <span>{SITE_CONFIG.phoneDisplay}</span>
             </a>
             <a
               href={`mailto:${SITE_CONFIG.email}`}
-              className="inline-flex items-center gap-1.5 transition-colors hover:text-[#F2EA49]"
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-white"
             >
               <Mail className="h-3.5 w-3.5 text-[#F2EA49]" aria-hidden="true" />
               <span>{SITE_CONFIG.email}</span>
             </a>
           </div>
 
-          <div className="flex items-center gap-4">
-            <span className="text-slate-300">
-              IPR No. 110/2006 · PERADI · AKHKI · IIPS
-            </span>
+          <div
+            className="inline-flex items-center overflow-hidden rounded-md border border-white/15 bg-white/5 text-[11px] font-semibold"
+            role="group"
+            aria-label="Language"
+          >
             <Link
-              href={switchedHref}
-              hrefLang={targetLocale}
-              className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-2.5 py-0.5 text-[11px] font-semibold text-white transition-colors hover:border-[#2CB34A] hover:bg-[#2CB34A]/20"
-              aria-label={`Switch language to ${dict.nav.switchLabel}`}
+              href={enHref}
+              hrefLang="en"
+              className={cn(
+                "px-2.5 py-0.5 transition-colors",
+                locale === "en"
+                  ? "bg-white text-[#0D1F45]"
+                  : "text-slate-300 hover:text-white"
+              )}
             >
-              <Globe className="h-3 w-3 text-[#2CB34A]" aria-hidden="true" />
-              <span>
-                {locale === "en" ? "EN" : "ID"} → {dict.nav.switchShort}
-              </span>
+              EN
+            </Link>
+            <Link
+              href={idHref}
+              hrefLang="id"
+              className={cn(
+                "px-2.5 py-0.5 transition-colors",
+                locale === "id"
+                  ? "bg-white text-[#0D1F45]"
+                  : "text-slate-300 hover:text-white"
+              )}
+            >
+              ID
             </Link>
           </div>
         </div>
       </div>
 
-      {/* Main Nav */}
+      {/* Main Navigation */}
       <nav
         aria-label={locale === "id" ? "Navigasi Utama" : "Primary Navigation"}
         className={cn(
           "border-b transition-all duration-300",
           scrolled
-            ? "border-slate-200/90 bg-white/95 shadow-sm backdrop-blur-md"
+            ? "border-slate-200/90 bg-white/95 shadow-xs backdrop-blur-md"
             : "border-slate-200/70 bg-white"
         )}
       >
@@ -132,17 +135,17 @@ export function Navbar({ dict }: NavbarProps) {
                   key={item.href}
                   href={targetHref}
                   className={cn(
-                    "relative rounded-md px-3 py-2 text-sm font-semibold transition-colors",
+                    "relative rounded-md px-3.5 py-2 text-sm font-semibold transition-colors",
                     active
                       ? "text-[#2859A5]"
-                      : "text-slate-700 hover:bg-slate-50 hover:text-[#2859A5]"
+                      : "text-slate-600 hover:text-[#0D1F45]"
                   )}
                 >
                   {item.label}
                   {active && (
                     <motion.span
                       layoutId="nav-active-underline"
-                      className="absolute right-3 bottom-0.5 left-3 h-[2.5px] rounded-full bg-[#2CB34A]"
+                      className="absolute right-3.5 bottom-0.5 left-3.5 h-[2px] rounded-full bg-[#2CB34A]"
                       transition={{ type: "spring", stiffness: 380, damping: 32 }}
                     />
                   )}
@@ -151,12 +154,12 @@ export function Navbar({ dict }: NavbarProps) {
             })}
           </div>
 
-          <div className="hidden items-center gap-2.5 lg:flex">
+          <div className="hidden items-center gap-3 lg:flex">
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border border-[#1B7D33]/25 bg-[#2CB34A]/10 px-3.5 py-2 text-sm font-semibold text-[#16652A] transition-colors hover:bg-[#2CB34A]/20"
+              className="inline-flex min-h-[40px] items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-100 hover:text-[#16652A]"
             >
               <MessageCircle className="h-4 w-4 text-[#1B7D33]" aria-hidden="true" />
               <span>{dict.nav.whatsappLabel}</span>

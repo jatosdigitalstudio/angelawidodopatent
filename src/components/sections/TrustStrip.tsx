@@ -9,26 +9,21 @@ export function TrustStrip({ dict }: TrustStripProps) {
   return (
     <section
       aria-label={dict.trustStrip.eyebrow}
-      className="border-b border-slate-200 bg-white"
+      className="border-b border-slate-200/90 bg-white"
     >
-      <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
-        <p className="text-center text-[11px] font-bold tracking-[0.2em] text-slate-500 uppercase">
-          {dict.trustStrip.eyebrow}
-        </p>
-        <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-          {dict.trustStrip.items.map((item) => (
+      <div className="mx-auto max-w-7xl px-4 py-5 sm:px-6">
+        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5 lg:divide-x lg:divide-slate-200">
+          {dict.trustStrip.items.map((item, idx) => (
             <div
               key={item.code}
-              className="flex items-center gap-3 rounded-xl border border-slate-200/80 bg-[#F8FAFC] px-3.5 py-3"
+              className={`flex items-center gap-2.5 ${idx > 0 ? "lg:pl-5" : ""}`}
             >
-              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#2859A5]/10 text-[#2859A5]">
-                <Award className="h-4 w-4" aria-hidden="true" />
-              </div>
+              <Award className="h-4 w-4 shrink-0 text-[#2859A5]" aria-hidden="true" />
               <div className="min-w-0">
                 <p className="text-xs font-extrabold tracking-wider text-[#0D1F45]">
                   {item.code}
                 </p>
-                <p className="truncate text-[11px] text-slate-600">{item.label}</p>
+                <p className="truncate text-[11px] text-slate-500">{item.label}</p>
               </div>
             </div>
           ))}

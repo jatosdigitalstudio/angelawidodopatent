@@ -22,7 +22,7 @@ export function buildOrganizationSchema(locale: Locale) {
     alternateName: "Angela & Widodo Intellectual Property Consultant",
     url: SITE_CONFIG.domain,
     logo: `${SITE_CONFIG.domain}/brand/awp-emblem.png`,
-    image: `${SITE_CONFIG.domain}/brand/opengraph-image.png`,
+    image: `${SITE_CONFIG.domain}/brand/opengraph-image.jpg`,
     description:
       locale === "id"
         ? "Konsultan Kekayaan Intelektual terdaftar di Jakarta dengan pengalaman lebih dari 20 tahun dan komitmen respons 24 jam untuk Paten, Merek, Desain Industri, Hak Cipta, litigasi HKI, serta perizinan BKPM & BPOM."
@@ -265,7 +265,7 @@ export function buildArticleSchema(locale: Locale, article: ArticleItem) {
         url: `${SITE_CONFIG.domain}/brand/awp-emblem.png`,
       },
     },
-    image: `${SITE_CONFIG.domain}/brand/opengraph-image.png`,
+    image: `${SITE_CONFIG.domain}/brand/opengraph-image.jpg`,
   };
 }
 
