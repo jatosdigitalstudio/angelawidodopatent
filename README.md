@@ -1,6 +1,6 @@
 # Angela Widodo Patent
 
-Official bilingual (`en` primary + `id`) website for **Angela Widodo Patent** (`https://angelawidodopatent.com`), built with Next.js (App Router), TypeScript, Tailwind CSS, Framer Motion, and Lenis smooth scroll, and engineered for **SEO, GEO (Generative Engine Optimization), and AEO (Answer Engine Optimization)**.
+Official bilingual (`en` primary + `id`) website for **Angela Widodo Patent** (`https://angelawidodo.com`), built with Next.js (App Router), TypeScript, Tailwind CSS, Framer Motion, and Lenis smooth scroll, and engineered for **SEO, GEO (Generative Engine Optimization), and AEO (Answer Engine Optimization)**.
 
 ## Tech Stack
 - **Framework:** Next.js 15 (App Router, Static & SSG pre-rendering) + TypeScript

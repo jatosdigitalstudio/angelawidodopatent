@@ -2,7 +2,7 @@ export const SITE_CONFIG = {
   brandName: "Angela Widodo Patent",
   brandLockup: "ANGELA & WIDODO",
   brandSubtitle: "INTELLECTUAL PROPERTY CONSULTANT",
-  domain: "https://angelawidodopatent.com",
+  domain: "https://angelawidodo.com",
   email: "info@angelawidodopatent.com",
   phoneDisplay: "+62 812 1032 0656",
   phoneE164: "+6281210320656",

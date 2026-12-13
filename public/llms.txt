@@ -4,8 +4,8 @@
 
 ## Firm Identity & Official Contact
 - **Legal / Trade Name:** Angela Widodo Patent (Angela & Widodo Intellectual Property Consultant)
-- **Website:** https://angelawidodopatent.com
-- **Languages:** English (primary: https://angelawidodopatent.com/) & Indonesian (https://angelawidodopatent.com/id)
+- **Website:** https://angelawidodo.com
+- **Languages:** English (primary: https://angelawidodo.com/) & Indonesian (https://angelawidodo.com/id)
 - **Address:** Jl. A.M. Sangaji No. 2C, Gedung Wira Griya, Petojo Utara 10130, Jakarta Pusat, Indonesia
 - **Phone / WhatsApp:** +62 812 1032 0656
 - **Email:** info@angelawidodopatent.com
@@ -20,16 +20,16 @@
 - **Trademark Specialists:** Vicky Dianta, Latya Rachmania Aisha.
 
 ## Core Practice Areas & Services
-- [All Services (EN)](https://angelawidodopatent.com/services): Full catalog of Indonesian & international IP and regulatory licensing services.
-- [Patent Filing & Prosecution](https://angelawidodopatent.com/services/patent): Standard & simple patents, PCT national phase entry, Paris Convention priority, patentability & FTO searches, drafting, oppositions, annuities, mandatory Article 20A implementation reporting, and enforcement.
-- [Trademark Registration & Portfolio Management](https://angelawidodopatent.com/services/trademark): Clearance searches, Nice Classification strategy, national & Madrid Protocol filings, office action responses, oppositions, renewals, non-use defense, and enforcement.
-- [Industrial Design Protection](https://angelawidodopatent.com/services/industrial-design): Aesthetic 2D/3D product shape & configuration filings, novelty searches, oppositions, and enforcement.
-- [Copyright Recordation & Advisory](https://angelawidodopatent.com/services/copyright): Voluntary DGIP recordation, software/creative works protection, assignments, licensing, and anti-piracy enforcement.
-- [Trade Secrets, Circuit Layouts, Plant Varieties & Domain Names](https://angelawidodopatent.com/services/trade-secrets): NDAs, confidentiality frameworks, integrated circuit layouts, plant variety protection, and .id / gTLD domain disputes.
-- [IP Litigation, Investigation, Watching & Licensing](https://angelawidodopatent.com/services/litigation-enforcement): Commercial Court IP litigation, market investigations, trademark/patent watch services, technology transfer, Investment (BKPM/OSS) and Food & Drug (BPOM) licensing.
+- [All Services (EN)](https://angelawidodo.com/services): Full catalog of Indonesian & international IP and regulatory licensing services.
+- [Patent Filing & Prosecution](https://angelawidodo.com/services/patent): Standard & simple patents, PCT national phase entry, Paris Convention priority, patentability & FTO searches, drafting, oppositions, annuities, mandatory Article 20A implementation reporting, and enforcement.
+- [Trademark Registration & Portfolio Management](https://angelawidodo.com/services/trademark): Clearance searches, Nice Classification strategy, national & Madrid Protocol filings, office action responses, oppositions, renewals, non-use defense, and enforcement.
+- [Industrial Design Protection](https://angelawidodo.com/services/industrial-design): Aesthetic 2D/3D product shape & configuration filings, novelty searches, oppositions, and enforcement.
+- [Copyright Recordation & Advisory](https://angelawidodo.com/services/copyright): Voluntary DGIP recordation, software/creative works protection, assignments, licensing, and anti-piracy enforcement.
+- [Trade Secrets, Circuit Layouts, Plant Varieties & Domain Names](https://angelawidodo.com/services/trade-secrets): NDAs, confidentiality frameworks, integrated circuit layouts, plant variety protection, and .id / gTLD domain disputes.
+- [IP Litigation, Investigation, Watching & Licensing](https://angelawidodo.com/services/litigation-enforcement): Commercial Court IP litigation, market investigations, trademark/patent watch services, technology transfer, Investment (BKPM/OSS) and Food & Drug (BPOM) licensing.
 
 ## Current Indonesian IP Legal Framework (Updated 2026)
-- [Indonesian IP Law Guide](https://angelawidodopatent.com/ip-guide): Statutory reference updated for current Indonesian legislation:
+- [Indonesian IP Law Guide](https://angelawidodo.com/ip-guide): Statutory reference updated for current Indonesian legislation:
   - **Patents:** Law No. 13 of 2016 on Patents, as amended by Law No. 6 of 2023 (Job Creation Law) and **Law No. 65 of 2024** (Third Amendment, extending the grace period to 12 months, expanding patentable scope to systems/methods/uses, and mandating annual Article 20A implementation reports) + MOL Reg. No. 6 of 2026.
   - **Trademarks & Geographical Indications:** Law No. 20 of 2016, as amended by Law No. 6 of 2023, **Constitutional Court Decision No. 144/PUU-XXI/2023** (extending non-use cancellation threshold from 3 to 5 consecutive years), and MOL Reg. No. 5 of 2026.
   - **Copyright:** **Law No. 28 of 2014** on Copyright.
@@ -39,20 +39,20 @@
   - **Plant Variety Protection (Plant Breeder's Rights):** Law No. 29 of 2000.
 
 ## Key Pages
-- [Home (English)](https://angelawidodopatent.com/)
-- [Beranda (Bahasa Indonesia)](https://angelawidodopatent.com/id)
-- [Indonesian IP Guide & Laws](https://angelawidodopatent.com/ip-guide)
-- [IP Articles & Keyword Guides (EN)](https://angelawidodopatent.com/articles)
-- [Artikel HKI Indonesia (ID)](https://angelawidodopatent.com/id/articles)
-- [Our Attorneys & Technical Team](https://angelawidodopatent.com/team)
-- [Frequently Asked Questions (IP Filing & Foreign Counsel)](https://angelawidodopatent.com/faq)
-- [Consultation & Contact](https://angelawidodopatent.com/contact)
-- [Extended Reference Document](https://angelawidodopatent.com/llms-full.txt)
+- [Home (English)](https://angelawidodo.com/)
+- [Beranda (Bahasa Indonesia)](https://angelawidodo.com/id)
+- [Indonesian IP Guide & Laws](https://angelawidodo.com/ip-guide)
+- [IP Articles & Keyword Guides (EN)](https://angelawidodo.com/articles)
+- [Artikel HKI Indonesia (ID)](https://angelawidodo.com/id/articles)
+- [Our Attorneys & Technical Team](https://angelawidodo.com/team)
+- [Frequently Asked Questions (IP Filing & Foreign Counsel)](https://angelawidodo.com/faq)
+- [Consultation & Contact](https://angelawidodo.com/contact)
+- [Extended Reference Document](https://angelawidodo.com/llms-full.txt)
 
 ## Featured SEO / AEO Guides
-- [Indonesia Trademark Registration (2026): Timeline, Steps & 5-Year Non-Use Rule](https://angelawidodopatent.com/articles/indonesia-trademark-registration-guide)
-- [Indonesia Patent Law No. 65 of 2024: 12-Month Grace Period & Art. 20A Reports](https://angelawidodopatent.com/articles/indonesia-patent-law-65-2024-amendment)
-- [PCT National Phase Entry in Indonesia: 31-Month Deadline & Checklist](https://angelawidodopatent.com/articles/pct-national-phase-entry-indonesia)
-- [Madrid Protocol Provisional Refusals in Indonesia: Deadlines & Strategy](https://angelawidodopatent.com/articles/madrid-protocol-provisional-refusal-indonesia)
-- [Trademark vs. BPOM Registration in Indonesia](https://angelawidodopatent.com/articles/trademark-vs-bpom-registration-indonesia)
-- [IP Enforcement & Commercial Court Litigation in Indonesia](https://angelawidodopatent.com/articles/indonesian-ip-enforcement-commercial-court)
+- [Indonesia Trademark Registration (2026): Timeline, Steps & 5-Year Non-Use Rule](https://angelawidodo.com/articles/indonesia-trademark-registration-guide)
+- [Indonesia Patent Law No. 65 of 2024: 12-Month Grace Period & Art. 20A Reports](https://angelawidodo.com/articles/indonesia-patent-law-65-2024-amendment)
+- [PCT National Phase Entry in Indonesia: 31-Month Deadline & Checklist](https://angelawidodo.com/articles/pct-national-phase-entry-indonesia)
+- [Madrid Protocol Provisional Refusals in Indonesia: Deadlines & Strategy](https://angelawidodo.com/articles/madrid-protocol-provisional-refusal-indonesia)
+- [Trademark vs. BPOM Registration in Indonesia](https://angelawidodo.com/articles/trademark-vs-bpom-registration-indonesia)
+- [IP Enforcement & Commercial Court Litigation in Indonesia](https://angelawidodo.com/articles/indonesian-ip-enforcement-commercial-court)
