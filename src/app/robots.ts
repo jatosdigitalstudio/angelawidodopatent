@@ -10,6 +10,11 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
       {
+        userAgent: ["Googlebot", "Googlebot-Image", "Bingbot"],
+        allow: ["/", "/favicon.ico", "/favicon-48x48.png", "/favicon-96x96.png", "/brand/"],
+        disallow: ["/api/"],
+      },
+      {
         userAgent: [
           "GPTBot",
           "ChatGPT-User",

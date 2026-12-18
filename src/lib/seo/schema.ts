@@ -12,21 +12,63 @@ export interface BreadcrumbItem {
 
 const ORG_ID = `${SITE_CONFIG.domain}/#organization`;
 const WEBSITE_ID = `${SITE_CONFIG.domain}/#website`;
+const IMELDA_ID = `${SITE_CONFIG.domain}/team#imelda-angela`;
+const YOGI_ID = `${SITE_CONFIG.domain}/team#yogi-widodo`;
 
 export function buildOrganizationSchema(locale: Locale) {
   return {
     "@context": "https://schema.org",
-    "@type": ["LegalService", "ProfessionalService"],
+    "@type": ["LegalService", "ProfessionalService", "Organization"],
     "@id": ORG_ID,
     name: SITE_CONFIG.brandName,
-    alternateName: "Angela & Widodo Intellectual Property Consultant",
+    legalName: "Angela Widodo Patent (Angela & Widodo Intellectual Property Consultant)",
+    alternateName: [
+      "Angela Widodo",
+      "Angela & Widodo",
+      "Angela & Widodo Intellectual Property Consultant",
+      "Angela Widodo IP",
+      "AWP",
+    ],
     url: SITE_CONFIG.domain,
-    logo: `${SITE_CONFIG.domain}/brand/awp-emblem.png`,
-    image: `${SITE_CONFIG.domain}/brand/opengraph-image.jpg`,
+    logo: {
+      "@type": "ImageObject",
+      "@id": `${SITE_CONFIG.domain}/#logo`,
+      url: `${SITE_CONFIG.domain}/brand/awp-emblem.png`,
+      contentUrl: `${SITE_CONFIG.domain}/brand/awp-emblem.png`,
+      width: 513,
+      height: 513,
+      caption: "Angela & Widodo Intellectual Property Consultant Emblem",
+    },
+    image: {
+      "@type": "ImageObject",
+      url: `${SITE_CONFIG.domain}/brand/opengraph-image.jpg`,
+      width: 1200,
+      height: 630,
+    },
     description:
       locale === "id"
-        ? "Konsultan Kekayaan Intelektual terdaftar di Jakarta dengan pengalaman lebih dari 20 tahun dan komitmen respons 24 jam untuk Paten, Merek, Desain Industri, Hak Cipta, litigasi HKI, serta perizinan BKPM & BPOM."
-        : "Registered Indonesian Intellectual Property Consultants in Central Jakarta with 20+ years experience and a 24-hour inquiry response commitment for Patent, Trademark, Industrial Design, Copyright, IP litigation, and BKPM/BPOM licensing.",
+        ? "Angela Widodo (Angela Widodo Patent / Angela & Widodo) adalah firma Konsultan Kekayaan Intelektual terdaftar di Jakarta Pusat yang didirikan oleh Imelda Angela (Konsultan HKI No. 110/2006) dan Ir. W. Yogi Widodo, S.H., M.Ak., LL.M. Berpengalaman 20+ tahun dengan komitmen respons 24 jam untuk Paten, Merek, Desain Industri, Hak Cipta, litigasi HKI, serta perizinan BKPM & BPOM."
+        : "Angela Widodo (officially Angela Widodo Patent / Angela & Widodo Intellectual Property Consultant) is a registered Indonesian intellectual property consulting firm in Central Jakarta co-founded by Imelda Angela (IPR Consultant No. 110/2006) and Ir. W. Yogi Widodo, S.H., M.Ak., LL.M. With 20+ years of experience and a 24-hour response commitment, the firm handles Patent, Trademark, Industrial Design, Copyright, IP litigation, and BKPM/BPOM licensing locally and worldwide.",
+    slogan:
+      locale === "id"
+        ? "Perlindungan Proaktif Kekayaan Intelektual di Indonesia & Pasar Global"
+        : "Proactive Intellectual Property Protection in Indonesia & Global Markets",
+    founder: [
+      {
+        "@type": "Person",
+        "@id": IMELDA_ID,
+        name: "Imelda Angela",
+      },
+      {
+        "@type": "Person",
+        "@id": YOGI_ID,
+        name: "Ir. W. Yogi Widodo, S.H., M.Ak., LL.M.",
+      },
+    ],
+    foundingLocation: {
+      "@type": "Place",
+      name: "Jakarta, Indonesia",
+    },
     telephone: SITE_CONFIG.phoneDisplay,
     email: SITE_CONFIG.email,
     priceRange: "$$",
@@ -65,6 +107,29 @@ export function buildOrganizationSchema(locale: Locale) {
       { "@type": "Country", name: "Indonesia" },
       { "@type": "Place", name: "Worldwide" },
     ],
+    memberOf: [
+      {
+        "@type": "Organization",
+        name: "PERADI (Indonesian Advocates Association)",
+      },
+      {
+        "@type": "Organization",
+        name: "AKHKI (Indonesian IP Consultants Association)",
+      },
+      {
+        "@type": "Organization",
+        name: "IIPS (Indonesian IP Society)",
+      },
+    ],
+    hasCredential: {
+      "@type": "EducationalOccupationalCredential",
+      credentialCategory: "Registered Intellectual Property Consultant",
+      identifier: "IPR Consultant No. 110/2006",
+      recognizedBy: {
+        "@type": "GovernmentOrganization",
+        name: "Directorate General of Intellectual Property (DGIP / DJKI), Ministry of Law, Republic of Indonesia",
+      },
+    },
     sameAs: [SITE_CONFIG.social.instagramUrl, SITE_CONFIG.social.linkedinUrl],
     knowsAbout: [
       "Indonesian Patent Law (Law No. 13 of 2016 as amended by Law No. 65 of 2024)",
@@ -106,8 +171,41 @@ export function buildWebsiteSchema(locale: Locale) {
     "@id": WEBSITE_ID,
     url: SITE_CONFIG.domain,
     name: SITE_CONFIG.brandName,
+    alternateName: ["Angela Widodo", "Angela & Widodo", "angelawidodo.com"],
     inLanguage: locale === "id" ? "id-ID" : "en-US",
     publisher: { "@id": ORG_ID },
+  };
+}
+
+export function buildWebPageSchema({
+  locale,
+  path,
+  name,
+  description,
+  type = "WebPage",
+}: {
+  locale: Locale;
+  path: string;
+  name: string;
+  description: string;
+  type?: "WebPage" | "AboutPage" | "CollectionPage" | "ContactPage";
+}) {
+  const url = `${SITE_CONFIG.domain}${localizedPath(locale, path)}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": type,
+    "@id": `${url}#webpage`,
+    url,
+    name,
+    description,
+    inLanguage: locale === "id" ? "id-ID" : "en-US",
+    isPartOf: { "@id": WEBSITE_ID },
+    about: { "@id": ORG_ID },
+    mainEntity: { "@id": ORG_ID },
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", "[data-speakable='true']"],
+    },
   };
 }
 
@@ -117,7 +215,7 @@ export function buildPartnersPersonSchema(locale: Locale) {
     "@graph": [
       {
         "@type": "Person",
-        "@id": `${SITE_CONFIG.domain}/team#imelda-angela`,
+        "@id": IMELDA_ID,
         name: "Imelda Angela",
         jobTitle:
           locale === "id"
@@ -148,9 +246,9 @@ export function buildPartnersPersonSchema(locale: Locale) {
       },
       {
         "@type": "Person",
-        "@id": `${SITE_CONFIG.domain}/team#yogi-widodo`,
+        "@id": YOGI_ID,
         name: "Ir. W. Yogi Widodo, S.H., M.Ak., LL.M.",
-        alternateName: "Wiharto Yogi Widodo",
+        alternateName: ["Wiharto Yogi Widodo", "Yogi Widodo"],
         jobTitle:
           locale === "id"
             ? "Managing Partner & Penasihat Senior"
@@ -263,9 +361,15 @@ export function buildArticleSchema(locale: Locale, article: ArticleItem) {
       logo: {
         "@type": "ImageObject",
         url: `${SITE_CONFIG.domain}/brand/awp-emblem.png`,
+        width: 513,
+        height: 513,
       },
     },
     image: `${SITE_CONFIG.domain}/brand/opengraph-image.jpg`,
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", "[data-speakable='true']"],
+    },
   };
 }
 

@@ -1,6 +1,8 @@
-import { CheckCircle2, Compass } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, CheckCircle2, Compass } from "lucide-react";
 import { Reveal } from "@/components/motion/Reveal";
 import type { SiteDictionary } from "@/lib/i18n/types";
+import { localizedPath } from "@/lib/utils";
 
 interface AboutSectionProps {
   dict: SiteDictionary;
@@ -20,9 +22,21 @@ export function AboutSection({ dict }: AboutSectionProps) {
             <h2 className="mt-2.5 font-serif text-3xl leading-tight font-semibold text-[#0D1F45] sm:text-4xl">
               {about.title}
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-slate-600">
+            <p data-speakable="true" className="mt-4 text-base leading-relaxed text-slate-600">
               {about.introductionBody1} {about.introductionBody2}
             </p>
+
+            <Link
+              href={localizedPath(dict.locale, "/about")}
+              className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#2859A5] hover:text-[#1B7D33]"
+            >
+              <span>
+                {dict.locale === "id"
+                  ? "Profil Lengkap Angela Widodo"
+                  : "Full Firm Profile & Credentials"}
+              </span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
 
             <blockquote className="mt-6 rounded-xl border-l-4 border-[#2CB34A] bg-white p-5 shadow-xs ring-1 ring-slate-200/70">
               <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[#2859A5] uppercase">

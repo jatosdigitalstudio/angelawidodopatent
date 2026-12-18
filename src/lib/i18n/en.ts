@@ -31,7 +31,7 @@ export const enDictionary: SiteDictionary = {
     headline: "Indonesian Patent & Trademark",
     headlineAccent: "Counsel.",
     subheadline:
-      "Filing, prosecution, enforcement, and BPOM licensing in Indonesia and abroad—built for foreign IP firms and growing enterprises.",
+      "Angela Widodo Patent (Angela & Widodo) is a Jakarta-based Indonesian IP consultancy handling patents, trademarks, designs, litigation, and BPOM licensing locally and abroad.",
     primaryCta: "Request Consultation",
     secondaryCta: "WhatsApp Direct",
     tertiaryCta: "View Services",
@@ -72,13 +72,13 @@ export const enDictionary: SiteDictionary = {
     ],
   },
   about: {
-    eyebrow: "About the Firm",
+    eyebrow: "About Angela Widodo",
     title: "Direct counsel. Clear timelines. Zero bloat.",
     philosophyTitle: "Philosophy",
     philosophyBody:
       "Proactive protection and maintenance of intellectual property in Indonesia and abroad—so your rights remain enforceable and commercially valuable.",
     introductionBody1:
-      "Founded by certified IP consultants with 20+ years in Indonesian IPR and government relations.",
+      "Angela Widodo (Angela Widodo Patent) is a registered Indonesian Intellectual Property consulting firm in Central Jakarta co-founded by Imelda Angela (IPR Consultant No. 110/2006) and Ir. W. Yogi Widodo, S.H., M.Ak., LL.M., bringing 20+ years of IPR and government relations experience.",
     introductionBody2:
       "We handle local DGIP filings, overseas registrations via foreign associates, and Indonesian regulatory licensing including Investment (BKPM) and Food & Drug (BPOM).",
     pillars: [

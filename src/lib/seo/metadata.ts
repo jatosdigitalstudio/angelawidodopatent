@@ -30,6 +30,8 @@ export function buildPageMetadata({
   const baseKeywords =
     locale === "en"
       ? [
+          "Angela Widodo",
+          "Angela & Widodo",
           "Angela Widodo Patent",
           "Indonesia patent attorney",
           "Indonesia trademark registration",
@@ -42,6 +44,8 @@ export function buildPageMetadata({
           "BPOM licensing Indonesia",
         ]
       : [
+          "Angela Widodo",
+          "Angela & Widodo",
           "Angela Widodo Patent",
           "Konsultan HKI Indonesia",
           "Jasa pendaftaran merek Jakarta",

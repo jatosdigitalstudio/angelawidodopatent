@@ -3,6 +3,7 @@ import {
   buildBreadcrumbSchema,
   buildFaqSchema,
   buildPartnersPersonSchema,
+  buildWebPageSchema,
 } from "@/lib/seo/schema";
 import { FAQS } from "@/lib/data/faqs";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -29,6 +30,12 @@ export function HomeView({ locale }: HomeViewProps) {
     <>
       <JsonLd
         data={[
+          buildWebPageSchema({
+            locale,
+            path: "/",
+            name: dict.meta.siteTitle,
+            description: dict.meta.defaultDescription,
+          }),
           buildPartnersPersonSchema(locale),
           buildFaqSchema(locale, homeFaqs),
           buildBreadcrumbSchema(locale, [

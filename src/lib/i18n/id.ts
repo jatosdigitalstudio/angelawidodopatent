@@ -31,7 +31,7 @@ export const idDictionary: SiteDictionary = {
     headline: "Konsultan Paten & Merek",
     headlineAccent: "Indonesia.",
     subheadline:
-      "Pendaftaran, penegakan hukum HKI, dan perizinan BPOM di Indonesia maupun luar negeri—untuk pelaku usaha lokal, UMKM, dan klien internasional.",
+      "Angela Widodo Patent (Angela & Widodo) adalah firma konsultan HKI terdaftar di Jakarta untuk pendaftaran paten, merek, desain, litigasi, serta perizinan BPOM di Indonesia dan luar negeri.",
     primaryCta: "Ajukan Konsultasi",
     secondaryCta: "Chat WhatsApp",
     tertiaryCta: "Lihat Layanan",
@@ -72,13 +72,13 @@ export const idDictionary: SiteDictionary = {
     ],
   },
   about: {
-    eyebrow: "Tentang Firma",
+    eyebrow: "Tentang Angela Widodo",
     title: "Tegas, terukur, dan efisien.",
     philosophyTitle: "Filosofi",
     philosophyBody:
       "Proaktif mendampingi, melindungi, dan memelihara Kekayaan Intelektual di Indonesia maupun luar negeri agar aset Anda terus bertumbuh.",
     introductionBody1:
-      "Didirikan oleh konsultan HKI bersertifikat dengan pengalaman lebih dari 20 tahun di bidang HKI dan hubungan pemerintahan.",
+      "Angela Widodo (Angela Widodo Patent) adalah firma Konsultan Kekayaan Intelektual terdaftar di Jakarta Pusat yang didirikan oleh Imelda Angela (Konsultan HKI No. 110/2006) dan Ir. W. Yogi Widodo, S.H., M.Ak., LL.M., dengan pengalaman 20+ tahun di bidang HKI dan hubungan pemerintahan.",
     introductionBody2:
       "Melayani pendaftaran DJKI, pendaftaran luar negeri melalui jaringan mitra internasional, serta perizinan Investasi (BKPM) dan Makanan/Obat (BPOM).",
     pillars: [

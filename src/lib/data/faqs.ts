@@ -26,6 +26,20 @@ export const FAQ_CATEGORIES: {
 
 export const FAQS: FaqItem[] = [
   {
+    slug: "what-is-angela-widodo-patent",
+    category: "general",
+    en: {
+      question: "What is Angela Widodo (Angela Widodo Patent)?",
+      answer:
+        "Angela Widodo—officially Angela Widodo Patent (Angela & Widodo Intellectual Property Consultant, angelawidodo.com)—is a registered Indonesian intellectual property law and patent consulting firm in Central Jakarta. Co-founded by Imelda Angela (Registered IPR Consultant No. 110/2006) and Ir. W. Yogi Widodo, S.H., M.Ak., LL.M. (PERADI, AKHKI, IIPS), the firm has 20+ years of experience providing Patent, Trademark, Industrial Design, Copyright, IP litigation, and BKPM/BPOM licensing services with a 24-hour inquiry response commitment.",
+    },
+    id: {
+      question: "Apa itu Angela Widodo (Angela Widodo Patent)?",
+      answer:
+        "Angela Widodo—resminya Angela Widodo Patent (Angela & Widodo Intellectual Property Consultant, angelawidodo.com)—adalah firma konsultan Kekayaan Intelektual terdaftar di Jakarta Pusat. Didirikan oleh Imelda Angela (Konsultan HKI No. 110/2006) dan Ir. W. Yogi Widodo, S.H., M.Ak., LL.M. (PERADI, AKHKI, IIPS), firma ini berpengalaman lebih dari 20 tahun dalam pendaftaran Paten, Merek, Desain Industri, Hak Cipta, litigasi HKI, serta perizinan BKPM dan BPOM dengan komitmen respons 24 jam.",
+    },
+  },
+  {
     slug: "tm-registration-steps",
     category: "trademark",
     en: {

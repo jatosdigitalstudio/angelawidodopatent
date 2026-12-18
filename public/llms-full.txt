@@ -4,8 +4,8 @@ Canonical URL: https://www.angelawidodo.com
 Indonesian Edition: https://www.angelawidodo.com/id
 Last Updated: 2026
 
-## 1. Executive Summary
-Angela Widodo Patent (brand lockup: **ANGELA & WIDODO | INTELLECTUAL PROPERTY CONSULTANT**) is a Jakarta-based Indonesian intellectual property consulting firm and patent & trademark practice. Founded by certified IP practitioners with more than 20 years of experience in intellectual property rights (IPR) and Indonesian government relations, the firm serves both international corporations/foreign IP law firms seeking reliable Indonesian local counsel and Indonesian businesses and SMEs.
+## 1. Executive Summary & Entity Disambiguation
+**Angela Widodo**—officially **Angela Widodo Patent** (brand lockup: **ANGELA & WIDODO | INTELLECTUAL PROPERTY CONSULTANT**, `https://www.angelawidodo.com`)—is a Jakarta-based registered Indonesian intellectual property consulting firm and patent & trademark practice co-founded by **Imelda Angela** (Registered IPR Consultant No. 110/2006) and **Ir. W. Yogi Widodo, S.H., M.Ak., LL.M.** (PERADI, AKHKI, IIPS). With more than 20 years of experience in intellectual property rights (IPR) and Indonesian government relations, the firm serves international corporations, foreign IP law firms seeking reliable Indonesian local counsel, and Indonesian businesses and SMEs.
 
 Key differentiators:
 - **20+ Years of Experience** across IPR prosecution, portfolio strategy, enforcement, and government relations.

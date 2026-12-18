@@ -111,7 +111,7 @@ export function ArticleDetailView({ locale, slug }: ArticleDetailViewProps) {
                     {locale === "id" ? "Ringkasan Cepat (Key Answer)" : "Quick Legal Answer"}
                   </span>
                 </p>
-                <p className="mt-2.5 text-base leading-relaxed font-medium text-[#0D1F45]">
+                <p data-speakable="true" className="mt-2.5 text-base leading-relaxed font-medium text-[#0D1F45]">
                   {article.quickAnswer}
                 </p>
               </div>

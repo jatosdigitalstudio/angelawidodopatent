@@ -103,6 +103,14 @@ export function Footer({ dict }: FooterProps) {
               {dict.footer.firmHeading}
             </h2>
             <ul className="mt-4 space-y-2 text-sm">
+              <li>
+                <Link
+                  href={localizedPath(locale, "/about")}
+                  className="text-slate-300 transition-colors hover:text-[#F2EA49]"
+                >
+                  {locale === "id" ? "Tentang Kami" : "About Firm"}
+                </Link>
+              </li>
               {dict.nav.items.map((item) => (
                 <li key={item.href}>
                   <Link
